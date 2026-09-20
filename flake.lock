@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1789464241,
-        "narHash": "sha256-dZtqzxnLiIhfZySowyQ+QHoDfytwGx3F6r+ahh0wtSg=",
+        "lastModified": 1789882081,
+        "narHash": "sha256-0+elsBJgO/CiiRF//AZG2rLX1e0vHX+4hSBMJffwGg4=",
         "ref": "main",
-        "rev": "ccbfb4763757d7e6af63aff6e780ac1faf9fcafb",
-        "revCount": 267,
+        "rev": "2d3fe1bc280d64b45919265886b5bd7502b14a4e",
+        "revCount": 270,
         "type": "git",
         "url": "ssh://git@github.com/withxat/Flag.git"
       },
