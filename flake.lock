@@ -1,26 +1,5 @@
 {
   "nodes": {
-    "flag": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1789882081,
-        "narHash": "sha256-0+elsBJgO/CiiRF//AZG2rLX1e0vHX+4hSBMJffwGg4=",
-        "ref": "main",
-        "rev": "2d3fe1bc280d64b45919265886b5bd7502b14a4e",
-        "revCount": 270,
-        "type": "git",
-        "url": "ssh://git@github.com/withxat/Flag.git"
-      },
-      "original": {
-        "ref": "main",
-        "type": "git",
-        "url": "ssh://git@github.com/withxat/Flag.git"
-      }
-    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1780902259,
@@ -39,7 +18,6 @@
     },
     "root": {
       "inputs": {
-        "flag": "flag",
         "nixpkgs": "nixpkgs"
       }
     }
